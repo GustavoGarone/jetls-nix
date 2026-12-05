@@ -7,8 +7,8 @@
   },
   "channels": {
     "nixos-26.05": {
-      "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
-      "narHash": "sha256-3bA0YD6HvigPzB3zsjIM2Q7KxflxFDV/+CqQG3n7F08=",
+      "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+      "narHash": "sha256-ZFSdGT2a6iMRkmZY7tVc6Tuxuh2+udijk/COzwU+9Uo=",
       "julia": "1.12.6"
     },
     "nixos-26.11": {
