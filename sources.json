@@ -1,8 +1,8 @@
 {
   "jetls": {
-    "tag": "2026-12-08",
-    "rev": "7d45b176d65ff34e083e8402bb54543f873dfa8d",
-    "hash": "sha256-6xqe99cesRZ3N7KTB+pVQxErfWLxJllDGkIt4KyVYLM=",
+    "tag": "2026-12-09",
+    "rev": "1be817af54b80c9eca4aaf2ca1d336ad0def24bc",
+    "hash": "sha256-BNuZ++AJYESt9GXMZP9Wcyzd0Fknz48Z877aqe/QpyM=",
     "juliaCompat": "1.12.2 - 1.15"
   },
   "channels": {
@@ -12,13 +12,13 @@
       "julia": "1.12.6"
     },
     "nixos-26.11": {
-      "rev": "c8885d2a398f53541d10ffc942829889bb43c941",
-      "narHash": "sha256-XLk/3XG8HewsCup96zvoSelliDgIY5J/uQJTBHFRLLk=",
+      "rev": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
+      "narHash": "sha256-VOpY2+ZkjM73wWLzA8h/wH6K6oCNd0xkPz/pTEQ4uPE=",
       "julia": "1.13.4"
     },
     "nixos-unstable": {
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
       "julia": "1.13.4"
     }
   }
