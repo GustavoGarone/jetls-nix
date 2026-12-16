@@ -7,18 +7,18 @@
   },
   "channels": {
     "nixos-26.05": {
-      "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
-      "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
+      "rev": "30b364446a7aa3aeffd1995c318a599063e6d541",
+      "narHash": "sha256-wh8Pnx5zmTkWtD1m51O4MbTtpV55y61KSLTyb7VQNjc=",
       "julia": "1.12.6"
     },
     "nixos-26.11": {
-      "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
-      "narHash": "sha256-8pBgmprtVWV3hA7J31K7NwHl9W8G9B27mjrBEAHa/yM=",
+      "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
+      "narHash": "sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo=",
       "julia": "1.13.4"
     },
     "nixos-unstable": {
-      "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
-      "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+      "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+      "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
       "julia": "1.13.4"
     }
   }
