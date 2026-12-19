@@ -1,14 +1,14 @@
 {
   "jetls": {
-    "tag": "2026-12-16",
-    "rev": "5bd1876e93c21c62fca67d9a9ce6c5abc3d0661f",
-    "hash": "sha256-bZi7MI6YzAmq40MEiJZUgiSvFzCoLICwn/ho4YR28+o=",
+    "tag": "2026-12-18",
+    "rev": "3c2566ad071663c94b4e49d4e3fb7d99462e16cb",
+    "hash": "sha256-gsZXvvmAy8G0e0AumGs7sdRKsPqB++TGj9WH5QxCA60=",
     "juliaCompat": "1.12.2 - 1.15"
   },
   "channels": {
     "nixos-26.05": {
-      "rev": "5d67bbb77f884d1241d78cc7037efa20762c5294",
-      "narHash": "sha256-Hfj9Ae0p9fi2b+O5NY3ohlPrzF4oZhR4WtuWeVP8AvY=",
+      "rev": "048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c",
+      "narHash": "sha256-pv6XUMHcBT2kuCpkmNAsArwMfWVDijc7woXOC/LqjFI=",
       "julia": "1.12.6"
     },
     "nixos-26.11": {
