@@ -12,8 +12,8 @@
       "julia": "1.12.6"
     },
     "nixos-26.11": {
-      "rev": "02a9f7a576edafdffba565cbfd9fabf5996e88f6",
-      "narHash": "sha256-uL+VwtefSFGHFkQv2/jqwzHQB7WsnK2KZAVAA5dggV8=",
+      "rev": "32495c760d5d963a175b0048d9447612acc3574f",
+      "narHash": "sha256-nQAwnpTmcUIDa69zhFZA75nCjxIBDa08l4Eq1ZQAhQ0=",
       "julia": "1.13.4"
     },
     "nixos-unstable": {
