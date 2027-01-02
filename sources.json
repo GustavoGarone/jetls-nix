@@ -17,8 +17,8 @@
       "julia": "1.13.4"
     },
     "nixos-unstable": {
-      "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
-      "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
+      "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
+      "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU=",
       "julia": "1.13.4"
     }
   }
